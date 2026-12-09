@@ -12,7 +12,7 @@ Em desenvolvimento.
 - Git
 - GitHub
 
-## Objetivo do software
+## Objetivo do software 
 
 O GastroDesconto é um sistema desenvolvido para auxiliar usuários na busca por restaurantes e cupons de desconto. O sistema permite o cadastro de restaurantes, visualização de cupons disponíveis e registro de avaliações dos usuários.
 
